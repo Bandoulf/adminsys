@@ -3,7 +3,7 @@
 Personnage Roblox **R6** animé façon *Dynasty Warriors* : poses exagérées, anticipations,
 coups secs, follow-through, toupies, saut-écrasé et un **Musou** (charge → tornade ascendante → impact).
 
-![aperçu](preview/musou_contact_sheet.png)
+![aperçu](preview/musou_contact_sheet.jpg)
 
 ## Contenu
 
