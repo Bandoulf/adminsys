@@ -1,0 +1,102 @@
+{
+ "nom": "Crabe",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.4576,
+    -0.0358
+   ],
+   "Size": [
+    2.2422,
+    2.1453,
+    2.1014
+   ],
+   "Tris": 2484,
+   "Kind": "Texture",
+   "Texture": "textures/Crabe_Head.png"
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.2049,
+    -0.0763
+   ],
+   "Size": [
+    2.511,
+    3.0399,
+    1.7983
+   ],
+   "Tris": 4240,
+   "Kind": "Texture",
+   "Texture": "textures/Crabe_Torso.png"
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.4668,
+    0.615,
+    0.0
+   ],
+   "Size": [
+    2.4254,
+    3.23,
+    1.6647
+   ],
+   "Tris": 3782,
+   "Kind": "Texture",
+   "Texture": "textures/Crabe_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.08,
+    0.36,
+    0.0
+   ],
+   "Size": [
+    1.6518,
+    2.72,
+    1.6647
+   ],
+   "Tris": 2848,
+   "Kind": "Texture",
+   "Texture": "textures/Crabe_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.0,
+    0.0,
+    -0.0075
+   ],
+   "Size": [
+    1.27,
+    2.0,
+    1.285
+   ],
+   "Tris": 1860,
+   "Kind": "Texture",
+   "Texture": "textures/Crabe_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    -0.0,
+    0.0,
+    -0.0075
+   ],
+   "Size": [
+    1.27,
+    2.0,
+    1.285
+   ],
+   "Tris": 1860,
+   "Kind": "Texture",
+   "Texture": "textures/Crabe_RightLeg.png"
+  }
+ },
+ "tris_total": 17074
+}

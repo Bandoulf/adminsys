@@ -1,0 +1,202 @@
+{
+ "nom": "Liche",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.3359,
+    0.0142
+   ],
+   "Size": [
+    1.6775,
+    2.0117,
+    1.5741
+   ],
+   "Tris": 1406,
+   "Kind": "Texture",
+   "Texture": "textures/Liche_Head.png"
+  },
+  "Head_Glow_Yeux": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    -0.005,
+    -0.778
+   ],
+   "Size": [
+    0.68,
+    0.17,
+    0.012
+   ],
+   "Tris": 24,
+   "Kind": "Glow",
+   "Color": [
+    148,
+    64,
+    255
+   ]
+  },
+  "Head_Glow_Gemme": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.51,
+    -0.78
+   ],
+   "Size": [
+    0.94,
+    0.28,
+    0.1
+   ],
+   "Tris": 24,
+   "Kind": "Glow",
+   "Color": [
+    127,
+    34,
+    255
+   ]
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.29,
+    -0.0224
+   ],
+   "Size": [
+    2.28,
+    2.58,
+    1.3452
+   ],
+   "Tris": 5812,
+   "Kind": "Texture",
+   "Texture": "textures/Liche_Torso.png"
+  },
+  "Torso_Glow_Gemme": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.62,
+    -0.709
+   ],
+   "Size": [
+    1.13,
+    0.32,
+    0.132
+   ],
+   "Tris": 24,
+   "Kind": "Glow",
+   "Color": [
+    127,
+    34,
+    255
+   ]
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.325,
+    0.49,
+    -0.015
+   ],
+   "Size": [
+    1.89,
+    2.98,
+    1.31
+   ],
+   "Tris": 1760,
+   "Kind": "Texture",
+   "Texture": "textures/Liche_LeftArm.png"
+  },
+  "LeftArm_Glow_Gemme": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.42,
+    0.83,
+    -0.33
+   ],
+   "Size": [
+    0.76,
+    0.27,
+    0.82
+   ],
+   "Tris": 16,
+   "Kind": "Glow",
+   "Color": [
+    127,
+    34,
+    255
+   ]
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.325,
+    0.49,
+    -0.015
+   ],
+   "Size": [
+    1.89,
+    2.98,
+    1.31
+   ],
+   "Tris": 1760,
+   "Kind": "Texture",
+   "Texture": "textures/Liche_RightArm.png"
+  },
+  "RightArm_Glow_Gemme": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.42,
+    0.83,
+    -0.33
+   ],
+   "Size": [
+    0.76,
+    0.27,
+    0.82
+   ],
+   "Tris": 16,
+   "Kind": "Glow",
+   "Color": [
+    127,
+    34,
+    255
+   ]
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.04,
+    0.0,
+    -0.02
+   ],
+   "Size": [
+    1.2,
+    2.0,
+    1.32
+   ],
+   "Tris": 1548,
+   "Kind": "Texture",
+   "Texture": "textures/Liche_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.04,
+    0.0,
+    -0.02
+   ],
+   "Size": [
+    1.2,
+    2.0,
+    1.32
+   ],
+   "Tris": 1548,
+   "Kind": "Texture",
+   "Texture": "textures/Liche_RightLeg.png"
+  }
+ },
+ "tris_total": 13938
+}

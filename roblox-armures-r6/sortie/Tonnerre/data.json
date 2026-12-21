@@ -1,0 +1,222 @@
+{
+ "nom": "Tonnerre",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.3206,
+    -0.0125
+   ],
+   "Size": [
+    3.2468,
+    1.8411,
+    1.535
+   ],
+   "Tris": 3680,
+   "Kind": "Texture",
+   "Texture": "textures/Tonnerre_Head.png"
+  },
+  "Head_Glow_Eclair": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.035,
+    -0.5785
+   ],
+   "Size": [
+    1.404,
+    1.03,
+    0.427
+   ],
+   "Tris": 92,
+   "Kind": "Glow",
+   "Color": [
+    56,
+    214,
+    255
+   ]
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.2404,
+    -0.0035
+   ],
+   "Size": [
+    2.28,
+    2.5593,
+    1.357
+   ],
+   "Tris": 1848,
+   "Kind": "Texture",
+   "Texture": "textures/Tonnerre_Torso.png"
+  },
+  "Torso_Glow_Eclair": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0022,
+    -0.165,
+    -0.094
+   ],
+   "Size": [
+    1.6476,
+    2.15,
+    1.312
+   ],
+   "Tris": 128,
+   "Kind": "Glow",
+   "Color": [
+    56,
+    214,
+    255
+   ]
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    0.0139,
+    0.2024,
+    -0.0419
+   ],
+   "Size": [
+    1.7551,
+    2.4048,
+    1.8457
+   ],
+   "Tris": 4176,
+   "Kind": "Texture",
+   "Texture": "textures/Tonnerre_LeftArm.png"
+  },
+  "LeftArm_Glow_Eclair": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.386,
+    -0.08,
+    -0.296
+   ],
+   "Size": [
+    0.352,
+    0.26,
+    0.532
+   ],
+   "Tris": 24,
+   "Kind": "Glow",
+   "Color": [
+    56,
+    214,
+    255
+   ]
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    -0.0139,
+    0.2024,
+    -0.0419
+   ],
+   "Size": [
+    1.7551,
+    2.4048,
+    1.8457
+   ],
+   "Tris": 4176,
+   "Kind": "Texture",
+   "Texture": "textures/Tonnerre_RightArm.png"
+  },
+  "RightArm_Glow_Eclair": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.386,
+    -0.08,
+    -0.296
+   ],
+   "Size": [
+    0.352,
+    0.26,
+    0.532
+   ],
+   "Tris": 24,
+   "Kind": "Glow",
+   "Color": [
+    56,
+    214,
+    255
+   ]
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.05,
+    0.0,
+    -0.085
+   ],
+   "Size": [
+    1.16,
+    2.0,
+    1.43
+   ],
+   "Tris": 1272,
+   "Kind": "Texture",
+   "Texture": "textures/Tonnerre_LeftLeg.png"
+  },
+  "LeftLeg_Glow_Eclair": {
+   "Part": "Left Leg",
+   "Offset": [
+    0.0,
+    -0.18,
+    -0.659
+   ],
+   "Size": [
+    0.17,
+    0.22,
+    0.072
+   ],
+   "Tris": 8,
+   "Kind": "Glow",
+   "Color": [
+    56,
+    214,
+    255
+   ]
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.05,
+    0.0,
+    -0.085
+   ],
+   "Size": [
+    1.16,
+    2.0,
+    1.43
+   ],
+   "Tris": 1272,
+   "Kind": "Texture",
+   "Texture": "textures/Tonnerre_RightLeg.png"
+  },
+  "RightLeg_Glow_Eclair": {
+   "Part": "Right Leg",
+   "Offset": [
+    -0.0,
+    -0.18,
+    -0.659
+   ],
+   "Size": [
+    0.17,
+    0.22,
+    0.072
+   ],
+   "Tris": 8,
+   "Kind": "Glow",
+   "Color": [
+    56,
+    214,
+    255
+   ]
+  }
+ },
+ "tris_total": 16708
+}

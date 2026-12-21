@@ -1,0 +1,142 @@
+{
+ "nom": "Lave",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.4298,
+    -0.0303
+   ],
+   "Size": [
+    2.7618,
+    2.0596,
+    1.5994
+   ],
+   "Tris": 1580,
+   "Kind": "Texture",
+   "Texture": "textures/Lave_Head.png"
+  },
+  "Head_Glow_Lave": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    -0.07,
+    -0.75
+   ],
+   "Size": [
+    0.71,
+    0.46,
+    0.04
+   ],
+   "Tris": 60,
+   "Kind": "Glow",
+   "Color": [
+    255,
+    122,
+    18
+   ]
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0067,
+    -0.0218,
+    -0.0159
+   ],
+   "Size": [
+    2.5655,
+    2.2108,
+    1.4983
+   ],
+   "Tris": 2614,
+   "Kind": "Texture",
+   "Texture": "textures/Lave_Torso.png"
+  },
+  "Torso_Glow_Lave": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.85,
+    -0.77
+   ],
+   "Size": [
+    0.0849,
+    0.0849,
+    0.01
+   ],
+   "Tris": 12,
+   "Kind": "Glow",
+   "Color": [
+    255,
+    122,
+    18
+   ]
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.0333,
+    0.1666,
+    0.0053
+   ],
+   "Size": [
+    1.5452,
+    2.3332,
+    1.5105
+   ],
+   "Tris": 2438,
+   "Kind": "Texture",
+   "Texture": "textures/Lave_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.0333,
+    0.1666,
+    0.0053
+   ],
+   "Size": [
+    1.5452,
+    2.3332,
+    1.5105
+   ],
+   "Tris": 2438,
+   "Kind": "Texture",
+   "Texture": "textures/Lave_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.0406,
+    0.0,
+    -0.0689
+   ],
+   "Size": [
+    1.4684,
+    2.0,
+    1.5823
+   ],
+   "Tris": 1930,
+   "Kind": "Texture",
+   "Texture": "textures/Lave_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.0406,
+    0.0,
+    -0.0689
+   ],
+   "Size": [
+    1.4684,
+    2.0,
+    1.5823
+   ],
+   "Tris": 1930,
+   "Kind": "Texture",
+   "Texture": "textures/Lave_RightLeg.png"
+  }
+ },
+ "tris_total": 13002
+}

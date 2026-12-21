@@ -1,0 +1,142 @@
+{
+ "nom": "Rose",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.2564,
+    0.7115,
+    0.1069
+   ],
+   "Size": [
+    2.3729,
+    2.603,
+    1.8061
+   ],
+   "Tris": 6122,
+   "Kind": "Texture",
+   "Texture": "textures/Rose_Head.png"
+  },
+  "Head_Glow_Gemme": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    -0.1,
+    -0.12
+   ],
+   "Size": [
+    1.68,
+    0.1,
+    0.1
+   ],
+   "Tris": 16,
+   "Kind": "Glow",
+   "Color": [
+    255,
+    77,
+    143
+   ]
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0007,
+    -0.1536,
+    -0.0536
+   ],
+   "Size": [
+    2.5749,
+    2.6071,
+    1.8368
+   ],
+   "Tris": 5880,
+   "Kind": "Texture",
+   "Texture": "textures/Rose_Torso.png"
+  },
+  "Torso_Glow_Gemme": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    0.1625,
+    -0.691
+   ],
+   "Size": [
+    0.15,
+    1.375,
+    0.098
+   ],
+   "Tris": 16,
+   "Kind": "Glow",
+   "Color": [
+    255,
+    77,
+    143
+   ]
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.0441,
+    0.2855,
+    0.0
+   ],
+   "Size": [
+    1.4268,
+    2.5711,
+    1.44
+   ],
+   "Tris": 4236,
+   "Kind": "Texture",
+   "Texture": "textures/Rose_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.0441,
+    0.2855,
+    0.0
+   ],
+   "Size": [
+    1.4268,
+    2.5711,
+    1.44
+   ],
+   "Tris": 4236,
+   "Kind": "Texture",
+   "Texture": "textures/Rose_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.065,
+    0.0,
+    0.0
+   ],
+   "Size": [
+    1.14,
+    2.0,
+    1.27
+   ],
+   "Tris": 2628,
+   "Kind": "Texture",
+   "Texture": "textures/Rose_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.065,
+    0.0,
+    0.0
+   ],
+   "Size": [
+    1.14,
+    2.0,
+    1.27
+   ],
+   "Tris": 2628,
+   "Kind": "Texture",
+   "Texture": "textures/Rose_RightLeg.png"
+  }
+ },
+ "tris_total": 25762
+}

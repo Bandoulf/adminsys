@@ -1,0 +1,162 @@
+{
+ "nom": "Glace",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.3307,
+    -0.0344
+   ],
+   "Size": [
+    1.7092,
+    1.8415,
+    1.7311
+   ],
+   "Tris": 948,
+   "Kind": "Texture",
+   "Texture": "textures/Glace_Head.png"
+  },
+  "Head_Glow_Gemme": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.48,
+    -0.8045
+   ],
+   "Size": [
+    0.17,
+    0.24,
+    0.091
+   ],
+   "Tris": 8,
+   "Kind": "Glow",
+   "Color": [
+    58,
+    157,
+    255
+   ]
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.115,
+    0.108
+   ],
+   "Size": [
+    2.8413,
+    2.87,
+    2.2635
+   ],
+   "Tris": 3408,
+   "Kind": "Texture",
+   "Texture": "textures/Glace_Torso.png"
+  },
+  "Torso_Glow_Gemme": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.075,
+    -0.746
+   ],
+   "Size": [
+    0.17,
+    1.25,
+    0.128
+   ],
+   "Tris": 16,
+   "Kind": "Glow",
+   "Color": [
+    58,
+    157,
+    255
+   ]
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.2427,
+    0.57,
+    0.0
+   ],
+   "Size": [
+    1.8454,
+    3.1399,
+    1.36
+   ],
+   "Tris": 2308,
+   "Kind": "Texture",
+   "Texture": "textures/Glace_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.035,
+    0.1,
+    0.0
+   ],
+   "Size": [
+    1.43,
+    2.2,
+    1.36
+   ],
+   "Tris": 2196,
+   "Kind": "Texture",
+   "Texture": "textures/Glace_RightArm.png"
+  },
+  "RightArm_Glow_Gemme": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.7745,
+    0.79,
+    0.0
+   ],
+   "Size": [
+    0.091,
+    0.24,
+    0.17
+   ],
+   "Tris": 8,
+   "Kind": "Glow",
+   "Color": [
+    58,
+    157,
+    255
+   ]
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "Size": [
+    1.27,
+    2.0,
+    1.27
+   ],
+   "Tris": 2412,
+   "Kind": "Texture",
+   "Texture": "textures/Glace_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "Size": [
+    1.27,
+    2.0,
+    1.27
+   ],
+   "Tris": 2412,
+   "Kind": "Texture",
+   "Texture": "textures/Glace_RightLeg.png"
+  }
+ },
+ "tris_total": 13716
+}

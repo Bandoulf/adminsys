@@ -1,0 +1,122 @@
+{
+ "nom": "Foret",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.3947,
+    -0.0266
+   ],
+   "Size": [
+    2.1882,
+    2.2572,
+    1.6132
+   ],
+   "Tris": 2730,
+   "Kind": "Texture",
+   "Texture": "textures/Foret_Head.png"
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.2603,
+    0.02
+   ],
+   "Size": [
+    2.4396,
+    3.0431,
+    1.86
+   ],
+   "Tris": 6978,
+   "Kind": "Texture",
+   "Texture": "textures/Foret_Torso.png"
+  },
+  "Torso_Glow_Ambre": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    0.47,
+    -0.708
+   ],
+   "Size": [
+    0.1905,
+    0.26,
+    0.104
+   ],
+   "Tris": 12,
+   "Kind": "Glow",
+   "Color": [
+    255,
+    138,
+    28
+   ]
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.1417,
+    0.0986,
+    0.0337
+   ],
+   "Size": [
+    1.5635,
+    2.1971,
+    1.6243
+   ],
+   "Tris": 3534,
+   "Kind": "Texture",
+   "Texture": "textures/Foret_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.1417,
+    0.0986,
+    0.0337
+   ],
+   "Size": [
+    1.5635,
+    2.1971,
+    1.6243
+   ],
+   "Tris": 3556,
+   "Kind": "Texture",
+   "Texture": "textures/Foret_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.0,
+    0.0,
+    -0.0275
+   ],
+   "Size": [
+    1.3,
+    2.0,
+    1.355
+   ],
+   "Tris": 1606,
+   "Kind": "Texture",
+   "Texture": "textures/Foret_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    -0.0,
+    0.0,
+    -0.0275
+   ],
+   "Size": [
+    1.3,
+    2.0,
+    1.355
+   ],
+   "Tris": 1584,
+   "Kind": "Texture",
+   "Texture": "textures/Foret_RightLeg.png"
+  }
+ },
+ "tris_total": 20000
+}

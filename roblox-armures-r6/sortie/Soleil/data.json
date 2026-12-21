@@ -1,0 +1,102 @@
+{
+ "nom": "Soleil",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.45,
+    -0.18
+   ],
+   "Size": [
+    1.96,
+    2.06,
+    1.76
+   ],
+   "Tris": 2250,
+   "Kind": "Texture",
+   "Texture": "textures/Soleil_Head.png"
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.4428,
+    -0.0378
+   ],
+   "Size": [
+    2.4,
+    3.0656,
+    1.4855
+   ],
+   "Tris": 6816,
+   "Kind": "Texture",
+   "Texture": "textures/Soleil_Torso.png"
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.0,
+    0.1,
+    0.0
+   ],
+   "Size": [
+    1.46,
+    2.2,
+    1.46
+   ],
+   "Tris": 3564,
+   "Kind": "Texture",
+   "Texture": "textures/Soleil_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    -0.0,
+    0.1,
+    0.0
+   ],
+   "Size": [
+    1.46,
+    2.2,
+    1.46
+   ],
+   "Tris": 3564,
+   "Kind": "Texture",
+   "Texture": "textures/Soleil_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.06,
+    0.0,
+    -0.0825
+   ],
+   "Size": [
+    1.18,
+    2.0,
+    1.465
+   ],
+   "Tris": 1472,
+   "Kind": "Texture",
+   "Texture": "textures/Soleil_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.06,
+    0.0,
+    -0.0825
+   ],
+   "Size": [
+    1.18,
+    2.0,
+    1.465
+   ],
+   "Tris": 1472,
+   "Kind": "Texture",
+   "Texture": "textures/Soleil_RightLeg.png"
+  }
+ },
+ "tris_total": 19138
+}

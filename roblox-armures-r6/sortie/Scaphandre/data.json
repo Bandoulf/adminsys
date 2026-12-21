@@ -1,0 +1,122 @@
+{
+ "nom": "Scaphandre",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.225,
+    -0.0916
+   ],
+   "Size": [
+    1.8337,
+    1.59,
+    1.7103
+   ],
+   "Tris": 2992,
+   "Kind": "Texture",
+   "Texture": "textures/Scaphandre_Head.png"
+  },
+  "Head_Glow_Verre": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.12,
+    -0.5026
+   ],
+   "Size": [
+    1.7381,
+    0.6303,
+    0.8347
+   ],
+   "Tris": 756,
+   "Kind": "Glow",
+   "Color": [
+    20,
+    182,
+    124
+   ]
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    0.3936,
+    0.1378
+   ],
+   "Size": [
+    3.32,
+    2.7873,
+    1.9657
+   ],
+   "Tris": 7608,
+   "Kind": "Texture",
+   "Texture": "textures/Scaphandre_Torso.png"
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.06,
+    0.13,
+    0.0
+   ],
+   "Size": [
+    1.58,
+    2.26,
+    1.52
+   ],
+   "Tris": 1516,
+   "Kind": "Texture",
+   "Texture": "textures/Scaphandre_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.06,
+    0.13,
+    0.0
+   ],
+   "Size": [
+    1.58,
+    2.26,
+    1.52
+   ],
+   "Tris": 1516,
+   "Kind": "Texture",
+   "Texture": "textures/Scaphandre_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.05,
+    0.0,
+    -0.08
+   ],
+   "Size": [
+    1.18,
+    2.0,
+    1.4
+   ],
+   "Tris": 1568,
+   "Kind": "Texture",
+   "Texture": "textures/Scaphandre_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.05,
+    0.0,
+    -0.08
+   ],
+   "Size": [
+    1.18,
+    2.0,
+    1.4
+   ],
+   "Tris": 1568,
+   "Kind": "Texture",
+   "Texture": "textures/Scaphandre_RightLeg.png"
+  }
+ },
+ "tris_total": 17524
+}

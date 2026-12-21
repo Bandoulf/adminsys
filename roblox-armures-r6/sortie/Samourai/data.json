@@ -1,0 +1,102 @@
+{
+ "nom": "Samourai",
+ "pieces": {
+  "Head_Tex": {
+   "Part": "Head",
+   "Offset": [
+    -0.0,
+    0.6828,
+    0.016
+   ],
+   "Size": [
+    1.884,
+    2.5956,
+    1.932
+   ],
+   "Tris": 2876,
+   "Kind": "Texture",
+   "Texture": "textures/Samourai_Head.png"
+  },
+  "Torso_Tex": {
+   "Part": "Torso",
+   "Offset": [
+    -0.0,
+    -0.1632,
+    -0.0296
+   ],
+   "Size": [
+    2.564,
+    2.4937,
+    1.6233
+   ],
+   "Tris": 5640,
+   "Kind": "Texture",
+   "Texture": "textures/Samourai_Torso.png"
+  },
+  "LeftArm_Tex": {
+   "Part": "Left Arm",
+   "Offset": [
+    -0.051,
+    0.0975,
+    0.0
+   ],
+   "Size": [
+    1.392,
+    2.195,
+    1.514
+   ],
+   "Tris": 3884,
+   "Kind": "Texture",
+   "Texture": "textures/Samourai_LeftArm.png"
+  },
+  "RightArm_Tex": {
+   "Part": "Right Arm",
+   "Offset": [
+    0.051,
+    0.0975,
+    0.0
+   ],
+   "Size": [
+    1.392,
+    2.195,
+    1.514
+   ],
+   "Tris": 3884,
+   "Kind": "Texture",
+   "Texture": "textures/Samourai_RightArm.png"
+  },
+  "LeftLeg_Tex": {
+   "Part": "Left Leg",
+   "Offset": [
+    -0.07,
+    0.0,
+    0.0
+   ],
+   "Size": [
+    1.15,
+    2.0,
+    1.29
+   ],
+   "Tris": 2788,
+   "Kind": "Texture",
+   "Texture": "textures/Samourai_LeftLeg.png"
+  },
+  "RightLeg_Tex": {
+   "Part": "Right Leg",
+   "Offset": [
+    0.07,
+    0.0,
+    0.0
+   ],
+   "Size": [
+    1.15,
+    2.0,
+    1.29
+   ],
+   "Tris": 2788,
+   "Kind": "Texture",
+   "Texture": "textures/Samourai_RightLeg.png"
+  }
+ },
+ "tris_total": 21860
+}
